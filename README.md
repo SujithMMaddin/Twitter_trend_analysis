@@ -26,7 +26,7 @@ README.md                          # Project documentation
 
 Clone the repository:
 
-git clone https://github.com/your-username/TrendLens.git
+git clone https://github.com/SujithMMaddin/Twitter_trend_analysis.git
 cd TrendLens
 
 
